@@ -36,6 +36,16 @@ Although I majored in mathematics, I'm not particularly good at it. X_X So I pre
 
 # 📝 Publications 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">CAGD 2026</div><img src='images/LSC.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Lifted Sibson Coordinates](https://kaikai-qin.github.io/)         
+Chenhao Ying, Zhenmin Yao, **Kaikai Qin**, Chunxue Wang, [Zhihao Wang\*](https://zhihaowangcg.github.io/), Chongyang Deng                                            
+[**Paper**](https://kaikai-qin.github.io/)
+- We lift each plana and combine their sample to a symmetric pair of points in 3D Sibson weights to obtain planar coordinates
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">PG 2026 (CGF)</div><img src='images/IVGCP.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
