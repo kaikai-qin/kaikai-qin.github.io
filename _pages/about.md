@@ -40,7 +40,7 @@ Although I majored in mathematics, I'm not particularly good at it. X_X So I pre
 <div class='paper-box-text' markdown="1">
 
 [Lifted Sibson Coordinates](https://kaikai-qin.github.io/)         
-Chenhao Ying, Zhenmin Yao, **Kaikai Qin**, Chunxue Wang, [Zhihao Wang\*](https://zhihaowangcg.github.io/), Chongyang Deng                                            
+[Chenhao Ying](https://chenhaoying798.github.io/), Zhenmin Yao, **Kaikai Qin**, Chunxue Wang, [Zhihao Wang\*](https://zhihaowangcg.github.io/), Chongyang Deng                                            
 [**Paper**](https://kaikai-qin.github.io/)
 - We lift each plana and combine their sample to a symmetric pair of points in 3D Sibson weights to obtain planar coordinates
 </div>
@@ -60,7 +60,7 @@ Yan Jing, [Kai Hormann](https://www.inf.usi.ch/hormann/), **Kaikai Qin**, Chongy
 <div class='paper-box-text' markdown="1">
 
 [C^0 Generalized Coons Volumes over Arbitrary Polyhedra](https://dl.acm.org/doi/10.1145/3799902.3811087)         
-**Kaikai Qin**#, [Zeqi Ge](https://gezeqi.github.io/)#, [Péter Salvi](https://www.iit.bme.hu/users/dr-salvi-p%C3%A9ter?language=en), Chenhao Ying, [Huibiao Wen](https://huibiaowen.github.io/), [Kepeng Xu](https://kepengxu.github.io/), [Shiqing Xin](https://irc.cs.sdu.edu.cn/~shiqing/index.html), Chongyang Deng\*                                             
+**Kaikai Qin**#, [Zeqi Ge](https://gezeqi.github.io/)#, [Péter Salvi](https://www.iit.bme.hu/users/dr-salvi-p%C3%A9ter?language=en), [Chenhao Ying](https://chenhaoying798.github.io/), [Huibiao Wen](https://huibiaowen.github.io/), [Kepeng Xu](https://kepengxu.github.io/), [Shiqing Xin](https://irc.cs.sdu.edu.cn/~shiqing/index.html), Chongyang Deng\*                                             
 [**Paper**](https://github.com/kaikai-qin/kaikai-qin.github.io/blob/main/images/2026-SIGGRAPH-C^0 Generalized Coons Volumes over Arbitrary Polyhedra.pdf)
 - In this paper, we generalize the Coons volume from hexahedral topology to arbitrary polyhedral topologies via generalized barycentric coordinates. We prove that the proposed generalized Coons volume possesses several desirable geometric properties and demonstrate its applications in computer graphics.
 - Thanks also to Dr. [Dong Xiao](https://submanifold.github.io/), [Shibo Liu](https://liu43.github.io/) and Qi Zhang from University of Science and Technology of China, for their generous sharing of models and high-order cages!
@@ -93,7 +93,7 @@ Yan Jing, [Kai Hormann](https://www.inf.usi.ch/hormann/), **Kaikai Qin**, Chongy
 
 [ C^0 Generalized Coons Patches for High-order Cage-based Deformation](https://dl.acm.org/doi/10.1145/3687972)   
 [**Paper**](https://github.com/kaikai-qin/kaikai-qin.github.io/blob/main/images/2024-TOG-C0 Generalized Coons Patches for High-order Cage-based Deformation.pdf)  
-**Kaikai Qin**, Yunhao Zhou, Chenhao Ying, Yajuan Li, and Chongyang Deng*
+**Kaikai Qin**, Yunhao Zhou, [Chenhao Ying](https://chenhaoying798.github.io/), Yajuan Li, and Chongyang Deng*
 - A generalization of the Coons patch via generalized barycentric coordinates.
 </div>
 </div>
